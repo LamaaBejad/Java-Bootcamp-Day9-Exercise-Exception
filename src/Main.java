@@ -13,9 +13,6 @@ public class Main {
             int num1 = input.nextInt();
             out.println("Enter num2 :");
             int num2 = input.nextInt();
-            if (num2 == 0) {
-                throw new ArithmeticException("Cannot divide by zero");
-            }
 
             System.out.println(num1 + " + " + num2  + " = " + (num1 + num2));
             System.out.println(num1 + " - " + num2  + " = " + (num1 - num2));
@@ -26,11 +23,11 @@ public class Main {
             out.println("Error: please enter a whole number");
             input.next();
         } catch (ArithmeticException e) {
-            out.println("Error: " + e.getMessage());
+            out.println("Error: cannot divide by zero");
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 1 finished.");
+            out.println("========== End of Question 1 ==========\n");
         }
 
         // 2. Write a Java program that takes a number as input and prints its multiplication table up to
@@ -47,7 +44,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 2 finished.");
+            out.println("========== End of Question 2 ==========\n");
         }
 
 //3. Write a Java program to print the area and perimeter of a circle
@@ -68,7 +65,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 3 finished.");
+            out.println("========== End of Question 3 ==========\n");
         }
 //4. Java program to find out the average of a set of integers
         try {
@@ -92,7 +89,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 4 finished.");
+            out.println("========== End of Question 4 ==========\n");
         }
 
 
@@ -117,7 +114,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 5 finished.");
+            out.println("========== End of Question 5 ==========\n");
         }
 
         //6. Write a Java program to reverse a word
@@ -147,7 +144,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 7 finished.");
+            out.println("========== End of Question 7 ==========\n");
         }
 
 //8 - Java program to convert the temperature in Centigrade to Fahrenheit
@@ -163,7 +160,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 8 finished.");
+            out.println("========== End of Question 8 ==========\n");
         }
 
 
@@ -175,18 +172,16 @@ public class Main {
             String text = input.nextLine();
             System.out.println("input number");
             int index = input.nextInt();
-            if (index >= 0 && index < text.length()) {
-                System.out.println("Character at index " + index + " is: " + text.charAt(index));
-            } else {
-                System.out.println("Invalid index");
-            }
+            System.out.println("Character at index " + index + " is: " + text.charAt(index));
         } catch (InputMismatchException e) {
             out.println("Error: please enter a whole number");
             input.next();
+        } catch (StringIndexOutOfBoundsException e) {
+            out.println("Error: index is out of range");
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 9 finished.");
+            out.println("========== End of Question 9 ==========\n");
         }
 
         //10. Write a Java program to print the area and perimeter of a rectangle.
@@ -211,7 +206,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 10 finished.");
+            out.println("========== End of Question 10 ==========\n");
         }
 
 
@@ -236,7 +231,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 11 finished.");
+            out.println("========== End of Question 11 ==========\n");
         }
 
 // 12. Write a Java program to convert seconds to hours, minutes and seconds.
@@ -256,7 +251,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 12 finished.");
+            out.println("========== End of Question 12 ==========\n");
         }
 
 // 13. Write a Java program that accepts four integers from the user and prints equal if all
@@ -282,7 +277,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 13 finished.");
+            out.println("========== End of Question 13 ==========\n");
         }
 // 14. Write a Java program that reads an integer and check whether it is negative, zero, or
 //positive.
@@ -308,7 +303,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 14 finished.");
+            out.println("========== End of Question 14 ==========\n");
         }
 
         // 15.Write a program to enter the numbers till the user wants and at the end it
@@ -341,7 +336,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 15 finished.");
+            out.println("========== End of Question 15 ==========\n");
         }
 
         //16 - Write a program that prompts the user to input an integer and then outputs the
@@ -363,7 +358,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 16 finished.");
+            out.println("========== End of Question 16 ==========\n");
         }
 // 17 - Write a program to enter the numbers till the user wants and at the end the
 //program should display the largest and smallest numbers entered.
@@ -395,7 +390,7 @@ public class Main {
         } catch (Exception e) {
             out.println("Unexpected error: " + e.getMessage());
         } finally {
-            out.println("Question 17 finished.");
+            out.println("========== End of Question 17 ==========\n");
         }
 // 18 - Determine and print the number of times the character ‘a’ appears in the input
 //entered by the user.
